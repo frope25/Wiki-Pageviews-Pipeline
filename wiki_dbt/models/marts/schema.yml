@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: mart_top_artikel_harian
+    columns:
+      - name: judul
+        data_tests:
+          - not_null
+      - name: total_dilihat
+        data_tests:
+          - not_null
