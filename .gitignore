@@ -3,5 +3,7 @@ raw/
 output/
 __pycache__/
 *.gz
+*.part
 *.parquet
+.env
 .DS_Store
