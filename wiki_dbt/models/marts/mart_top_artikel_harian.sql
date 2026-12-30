@@ -13,7 +13,10 @@ harian AS (
         SUM(jumlah_dilihat) AS total_dilihat
     FROM {{ ref('stg_pageviews') }}
     WHERE tanggal_wib IN (SELECT tanggal_wib FROM hari_lengkap)
-        AND JUDUL NOT IN ('XNXX', 'XHamster', 'Film_porno', 'XXX_(film)')
+        AND JUDUL NOT IN (
+            'XNXX', 'XHamster', 'Film_porno', 'XXX_(film)',
+            'XVideos', 'Singapore_Pools', 'Toto_Ltd'
+            )
     GROUP BY tanggal_wib, judul
 )
 
